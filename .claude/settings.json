@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh \"${CLAUDE_PROJECT_DIR}/.claude/hooks/sessionstart-canary.sh\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
